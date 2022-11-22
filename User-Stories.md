@@ -19,7 +19,7 @@ Since people's interests may change over time or because I simply want to person
 * Only a registered user can edit their own profile page.
 * A registered user will see a button that will allow them to edit their page.
 
-# Delete
+## Delete
 As a registered user, I would like the option to delete my account as well as my profile page in the off chance that I might not want to be a user of your wonderful 
 
 ### Acceptance Criteria
@@ -30,13 +30,43 @@ As a registered user, I would like the option to delete my account as well as my
 ## Create
 As a registered user, I would like to be able to network with people I meet on the site. If I find someone who I want to be friends with, I would like to be able to send a request to them that they can choose to accept.
 
-* Users can request to add another user as a friend. The request can be accepted, rejected, or kept in limbo.
-* Users can unfriend users who they have friended
+### Acceptance Criteria
+* Once a friend request is sent, the other user must accept or reject the request.
+
+## READ
+As a registered user, I would like to be able to view all of the friends that I have, so I can see all of their wonderful faces at once.
+
+### Acceptance Criteria
+* Only a registered user will be able to view all of a user's friends
+
+
+## UPDATE/DELETE
+As a registered user, I would like to be able to unfriend other users in the event that I no longer wish to have contact with them.
+
 
 # :speech_balloon: Comments
-* Users who are logged-in will be able to comment on other users pages
-* Users can edit and delete their own comments
+## CREATE
+As a user I would like to be able to comment on another user's profile and share my thoughts with other users.
+
+## READ
+As a user, I would like to be a able to view comments on another user's page as well as all the comments on my own.
+
+## UPDATE
+As a user, I would like to edit comments that I have created on another user's page.
+
+## DELETE
+As a user, I would like to delete comments that I have created and also delete other user's comments that have been created on my profile page.
+
 
 # :memo: Blog Posts
-* Users can create blog posts on their profile page
-* Users can update and delete their own blog posts
+## CREATE
+As a user, I would like to be able to create blog posts to share my musings on life with other users.
+
+## READ
+As a user, I would like to be able to see all of the blog posts created by me and other user's blog posts.
+
+## UPDATE
+As a user, I would like to be able to edit my own blog posts.
+
+## DELETE
+As a user, I would like to be able to delete the blog posts that I have created.
