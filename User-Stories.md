@@ -26,3 +26,17 @@ As a registered user, I would like the option to delete my account as well as my
 * Only a registered user can delete their profile page.
 * On the user's page, a button will be displayed which will allow for the deletion of the profile page.
 
+# :couple_with_heart_woman_man: Friends
+## Create
+As a registered user, I would like to be able to network with people I meet on the site. If I find someone who I want to be friends with, I would like to be able to send a request to them that they can choose to accept.
+
+* Users can request to add another user as a friend. The request can be accepted, rejected, or kept in limbo.
+* Users can unfriend users who they have friended
+
+# :speech_balloon: Comments
+* Users who are logged-in will be able to comment on other users pages
+* Users can edit and delete their own comments
+
+# :memo: Blog Posts
+* Users can create blog posts on their profile page
+* Users can update and delete their own blog posts
