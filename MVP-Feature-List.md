@@ -14,7 +14,7 @@
 * Users can edit and delete their own comments
 
 # Friends
-* Users can request to add another user as a friend
+* Users can request to add another user as a friend. The request can be accepted, rejected, or kept in limbo.
 * Users can unfriend users who they have friended
 
 # Blog Posts
