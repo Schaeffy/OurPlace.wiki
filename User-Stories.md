@@ -16,4 +16,8 @@ As a visitor to the site or as a registered user, I would like to be a able to v
 Since people's interests may change over time or because I simply want to personalize my page, I would like to be able to edit and update my profile page and all the relevant info about myself.
 
 ### Acceptance Criteria
-* 
+* Only a registered user can edit their own profile page.
+* A registered user will see a button that will allow them to edit their page.
+
+# Delete
+As a registered user, I would like the option to delete my account as well as my profile page in the off chance that I might not want to be a user of your wonderful 
