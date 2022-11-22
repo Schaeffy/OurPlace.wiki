@@ -21,3 +21,8 @@ Since people's interests may change over time or because I simply want to person
 
 # Delete
 As a registered user, I would like the option to delete my account as well as my profile page in the off chance that I might not want to be a user of your wonderful 
+
+### Acceptance Criteria
+* Only a registered user can delete their profile page.
+* On the user's page, a button will be displayed which will allow for the deletion of the profile page.
+
